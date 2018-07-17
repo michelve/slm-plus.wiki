@@ -1,4 +1,4 @@
-```
+```php
 <?php
 // Post URL
 $postURL = "http://sample.com";
