@@ -10,7 +10,7 @@
 
 ### slm_action
 
-`
+```
 /*
  * This class listens for API query and executes the API requests
  * Available API Actions
@@ -21,4 +21,4 @@
  * 5) slm_remove
  * 6) slm_check
  */
-`
+```
