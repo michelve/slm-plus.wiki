@@ -1,9 +1,9 @@
 ```php
 
 function check_license(){
-    $sml_url    = 'https://pilotkit.co/';
+    $sml_url    = 'https://domain.com/';
     $slm_action = 'slm_check';
-    $secret_key = '89gnpklsbd6553bd5.06777yrvh5fs7836739';
+    $secret_key = '89gOJB54bd6553bd5.06777yr5NSbgT4';
 
     $license_key = get_license_key();
     $api_call    = $sml_url . '?secret_key=' . $secret_key . '&slm_action=' . $slm_action . '&license_key=' . $license_key;
