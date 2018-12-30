@@ -5,6 +5,7 @@
      * 2) secret_key
      * 3) license_key
      * 4) registered_domain (optional)
+     * 5) registered_devices (optional)
      */
 ```
 
