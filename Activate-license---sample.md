@@ -1,7 +1,5 @@
 ```php
 
-<?php
-
     $sml_url    =  'enter_website_api_here';
     $slm_action = 'slm_activate';
 
