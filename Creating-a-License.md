@@ -49,7 +49,7 @@ The `CreateLicense.php` file allows you to securely create a new license in your
 ## Example Usage
 
 Below is a complete example of using `CreateLicense.php` to create a new license:
-
+```php
    require_once 'CreateLicense.php';
 
    $licenseData = [
@@ -65,6 +65,7 @@ Below is a complete example of using `CreateLicense.php` to create a new license
 
    $createLicense = new CreateLicense();
    $createLicense->create($licenseData);
+```
 
 ## Next Steps
 
