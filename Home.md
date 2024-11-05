@@ -42,11 +42,11 @@ Each action file includes code to make API calls using `LicenseAPI.php`, process
 
 To get started with SLM Plus, see our guides on:
 - **[Setting Up CoreConfig](./docs/CoreConfig.md)**
-- **[Creating a License](./docs/CreateLicense.md)**
-- **[Activating a License](./docs/ActivateLicense.md)**
-- **[Deactivating a License](./docs/DeactivateLicense.md)**
-- **[Checking License Status](./docs/CheckLicense.md)**
-- **[Retrieving License Information](./docs/GetLicenseInfo.md)**
+- **[Creating a License](./docs/Create-a-License.md)**
+- **[Activating a License](./docs/Activate-a-License.md)**
+- **[Deactivating a License](./docs/Deactivate-a-License.md)**
+- **[Checking License Status](./docs/Check-a-License.md)**
+- **[Retrieving License Information](./docs/GetLicense-Info.md)**
 
 ## Support and Contributions
 
